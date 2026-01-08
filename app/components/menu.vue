@@ -19,7 +19,7 @@
 
 <style scoped>
  .link {
-  @apply p-1 hover:bg-gray-200 dark:hover:bg-gray-800;
+  @apply p-1 hover:bg-gray-200 dark:hover:bg-gray-800 text-2xl md:text-base;
  }
 
 </style>

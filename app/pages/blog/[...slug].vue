@@ -3,10 +3,10 @@
     class="prose dark:prose-invert prose-pre:bg-gray-100 dark:prose-pre:bg-gray-800 max-w-none"
   >
     <div class="grid grid-cols-6 gap-16" v-if="blog">
-      <div :class="blog.toc ? 'col-span-4' : 'col-span-6'">
+      <div :class="blog.toc ? 'col-span-6 md:col-span-4' : 'col-span-6'"">
         <ContentRenderer :value="blog" />
       </div>
-      <div class="col-span-2 not-prose" v-if="blog.toc">
+      <div class="col-span-2 not-prose hidden md:block" v-if="blog.toc">
         <aside class="sticky top-8">
           <div class="font-semibold mb-2">Table of Contents</div>
           <TocLinks :links="blog.body.toc.links" :active-id="activeId" />

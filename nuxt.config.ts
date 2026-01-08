@@ -5,7 +5,10 @@ export default defineNuxtConfig({
     compatibilityVersion: 5,
   },
   devtools: { enabled: true },
-  modules: ['@nuxtjs/tailwindcss', '@nuxtjs/color-mode', '@nuxt/content'],
+  modules: ['@nuxtjs/tailwindcss', '@nuxtjs/color-mode', '@nuxt/content', '@nuxtjs/sitemap'],
+  sitemap: {
+    siteUrl: 'http://localhost:3000',
+  },
   app: {
     pageTransition: { name: 'page', mode: 'out-in' },
   },
