@@ -1,7 +1,7 @@
 ---
 description: A beginner's guide to getting started with Vue 3.
 image: /images/vue-logo.png
-publishedAt: 2025-01-06 17:15:00
+publishedAt: "2025-01-06 17:15:00"
 head:
   meta:
     - name: 'og:image'

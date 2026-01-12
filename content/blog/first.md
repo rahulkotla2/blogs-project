@@ -13,7 +13,7 @@ head:
       content: '© 2022 NuxtLabs'
     - name: 'og:title'
       content: 'This is an OpenGraph title'
-publishedAt: 2024-01-04 17:15:00
+publishedAt: "2024-01-04 17:15:00"
 toc: true
 ---
 

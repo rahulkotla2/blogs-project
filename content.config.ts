@@ -1,15 +1,14 @@
 import { defineContentConfig, defineCollection } from "@nuxt/content";
-import { asSitemapCollection } from '@nuxtjs/sitemap/content'
+import { asSitemapCollection } from "@nuxtjs/sitemap/content";
 import { z } from "zod";
 
 const headSchema = z.object({
-  meta: z
-    .array(
-      z.object({
-        name: z.string(),
-        content: z.string(),
-      })
-    )
+  meta: z.array(
+    z.object({
+      name: z.string(),
+      content: z.string(),
+    })
+  ),
 });
 
 export default defineContentConfig({
@@ -22,10 +21,6 @@ export default defineContentConfig({
         publishedAt: z.date().optional(),
         toc: z.boolean().optional(),
       }),
-      ...asSitemapCollection({
-        type: 'page',
-        source: "blog/**/*.md",
-      }),
     }),
 
     pages: defineCollection({
@@ -34,11 +29,13 @@ export default defineContentConfig({
       schema: z.object({
         head: headSchema.optional(),
       }),
-      ...asSitemapCollection({
-        type: 'page',
-        source: "*.md",
-      }),
     }),
-    
+
+    content: defineCollection(
+      asSitemapCollection({
+        type: "page",
+        source: "**/*.md",
+      })
+    ),
   },
 });
